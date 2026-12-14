@@ -1,25 +1,21 @@
-#Smoking and Health Analysis Dashboard
+# Smoking and Health Analysis Dashboard
 
-Project Overview
-
+## Project Overview
 This project analyzes patient-level smoking and health data using Microsoft Power BI.
 
-Objectives
-
+## Objectives
 - Analyze smoking patterns.
 - Explore patient health conditions.
 - Compare cholesterol and blood pressure indicators.
 - Analyze smoking patterns across age groups.
 - Visualize health insights using an interactive dashboard.
 
-Tools Used
-
+## Tools Used
 - Microsoft Power BI Desktop
 - Microsoft Excel / CSV
 - DAX
 
-Dashboard Features
-
+## Dashboard Features
 - KPI Cards
 - Smoking Status Distribution
 - Cigarette Consumption Analysis
@@ -28,10 +24,8 @@ Dashboard Features
 - Age Group Analysis
 - Interactive Slicers
 
-Internship
-
+## Internship
 Sapphire IQ – AI/ML Internship
 
-Author
-
+## Author
 Sandhya S.
